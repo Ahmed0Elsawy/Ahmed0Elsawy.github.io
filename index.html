@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta name="theme-color" content="#0a1429" />
+    <meta name="theme-color" content="#0b1014" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
@@ -26,7 +26,7 @@
     />
     <meta
       property="og:image:alt"
-      content="Ahmed Ayman Elsawy, AI Engineer — blue mathematical surface"
+      content="Ahmed Ayman Elsawy, AI Engineer — PHARAOH-Guard evaluation"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
@@ -55,172 +55,494 @@
     <header>
       <div class="wrap bar">
         <a class="brand" href="#top"
-          ><img alt="" width="34" height="34" src="assets/mark.svg" />Ahmed
+          ><img alt="" src="assets/mark.svg" width="34" height="34" />Ahmed
           Elsawy</a
         >
+        <button id="toggle" aria-expanded="false" aria-controls="links" hidden>
+          Menu
+        </button>
+        <nav aria-label="Main" id="links">
+          <a href="#work">Work</a><a href="#about">Expertise</a
+          ><a href="#experience">Background</a><a href="#contact">Contact</a>
+        </nav>
         <a class="cv" download href="documents/ahmed-ayman-elsawy-cv.pdf"
           >Download CV ↓</a
         >
-        <button hidden id="toggle" aria-controls="links" aria-expanded="false">
-          Menu
-        </button>
-        <nav id="links" aria-label="Primary">
-          <a href="#work">Projects</a><a href="#about">About</a
-          ><a href="#experience">Background</a><a href="#contact">Contact</a>
-        </nav>
       </div>
     </header>
-    <main id="main" class="wrap">
+    <main class="wrap" id="main">
       <section class="hero">
         <div>
-          <div class="status micro">Open to AI engineering roles</div>
+          <div class="eyebrow">AI Engineer · Cairo, Egypt</div>
           <h1>Ahmed Ayman<br />Elsawy<span>.</span></h1>
-          <p class="role">AI Engineer <small>Cairo, Egypt</small></p>
           <p class="intro">
-            I build AI agents that explain crowd risk and machine learning tools
-            that train models right in your browser.
+            I build AI systems for decisions under uncertainty, from crowd risk
+            assessment at heritage sites to machine learning that runs in your
+            browser.
           </p>
           <div class="actions">
-            <a class="primary" href="#work">Explore projects ↓</a
+            <a class="primary" href="#work">Explore work <span>↓</span></a
             ><a href="https://github.com/Ahmed0Elsawy">GitHub ↗</a
             ><a href="https://www.linkedin.com/in/ahmed-ayman-elsawy/"
               >LinkedIn ↗</a
             >
           </div>
         </div>
-        <figure>
-          <img
-            src="assets/field.svg"
-            width="600"
-            height="480"
-            alt=""
-            fetchpriority="high"
-          />
-          <figcaption class="micro">
-            01 &nbsp; / &nbsp; Synthetic response surface
-          </figcaption>
-        </figure>
+        <aside class="measure" aria-label="PHARAOH-Guard evaluation">
+          <div class="spread">
+            <span class="label">PHARAOH-Guard</span>
+            <div
+              class="switch"
+              hidden
+              aria-label="Critical class metric"
+              role="group"
+            >
+              <button aria-pressed="true">Recall</button
+              ><button aria-pressed="false">Precision</button>
+            </div>
+          </div>
+          <div class="data">
+            <div aria-live="polite" aria-atomic="true" id="chart">
+              <div class="reading">
+                <strong>98.15%</strong><span>Critical-class recall</span>
+              </div>
+              <div class="cells" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                ><i class="bad"></i>
+              </div>
+              <div class="legend">
+                <span><i></i>53 detected</span
+                ><span><i class="bad"></i>1 missed</span>
+              </div>
+              <p>
+                Of 54 simulated Critical cases, the model caught 53. It
+                classified the remaining case as High.
+              </p>
+            </div>
+            <a class="citation" href="#evaluation">Explore the evaluation ↓</a>
+          </div>
+        </aside>
       </section>
       <section id="work">
-        <div class="sectionHead">
-          <h2>Selected work<span>.</span></h2>
+        <div class="spread sectionhead">
+          <h2>Selected work</h2>
+          <div class="jump">
+            <a href="#pharaoh">01 PHARAOH-Guard</a
+            ><a href="#smartml">02 SmartML</a><a href="#more">03–05 More</a>
+          </div>
           <a href="https://github.com/Ahmed0Elsawy?tab=repositories"
             >All repositories ↗</a
           >
         </div>
-        <div class="pair">
-          <article id="pharaoh">
-            <div class="diagram" aria-hidden="true">
-              <div class="micro">01 &nbsp; / &nbsp; Agentic AI</div>
-              <svg viewBox="0 0 480 128">
-                <path
-                  d="M58 64H143Q165 64 165 35T190 9H242Q264 9 264 35T286 64H420M143 64Q165 64 165 93T190 119H242Q264 119 264 93T286 64M165 64H264"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="2"
-                />
-                <g fill="currentColor">
-                  <circle cx="58" cy="64" r="9" />
-                  <circle cx="215" cy="9" r="7" />
-                  <circle cx="215" cy="64" r="7" />
-                  <circle cx="215" cy="119" r="7" />
-                  <circle cx="420" cy="64" r="9" />
-                </g>
-              </svg>
-              <div class="flow">
-                <span>Site data</span><span>Risk + rules</span
-                ><span>Guidance</span>
+        <article id="pharaoh">
+          <div class="caseTop">
+            <div>
+              <div class="label">
+                01 &nbsp; / &nbsp; Crowd risk &amp; agentic AI
               </div>
-            </div>
-            <div class="copy">
               <h3>PHARAOH-Guard</h3>
               <p>
-                How should operators respond when crowd risk rises? This system
-                pairs a four-class risk model with rules for eight Egyptian
-                heritage sites.
+                Eight Egyptian heritage sites, one operational question. When a
+                crowd starts to build, should staff monitor, reroute visitors or
+                restrict entry?
               </p>
-              <p class="tools">Python · FastAPI · LangGraph · FAISS</p>
-              <div class="result">
-                <b>98.15%</b> Critical-class recall
-                <span>13,984 test rows</span>
-              </div>
-              <details>
-                <summary>Risk model &amp; evaluation</summary>
-                <p>
-                  The guidance layer maps risk to actions. A LangGraph agent can
-                  query operational tools, while a separate supervisor
-                  coordinates analyst, historian and writer agents. FAISS
-                  retrieves historical context. The API records dispatch
-                  decisions for review.
-                </p>
-                <p>
-                  On 13,984 held-out rows, logistic regression achieved
-                  <strong>96.6% accuracy</strong>,
-                  <strong>0.9267 macro F1</strong> and
-                  <strong>98.15% Critical-class recall</strong>. See the
-                  <a
-                    href="https://github.com/Ahmed0Elsawy/Pharaoh-gurad/blob/main/data/model_metrics.json"
-                    >model evaluation</a
-                  >. These scores describe classification and do not establish
-                  safety outcomes at live sites.
-                </p>
-              </details>
-              <a href="https://github.com/Ahmed0Elsawy/Pharaoh-gurad"
-                >PHARAOH-Guard source ↗</a
-              >
-            </div>
-          </article>
-          <article id="smartml">
-            <div class="diagram" aria-hidden="true">
-              <div class="micro">02 &nbsp; / &nbsp; Browser AutoML</div>
-              <svg
-                viewBox="0 0 480 128"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-              >
-                <path
-                  d="M20 18h80v92H20zM20 40h80M20 64h80M20 88h80M47 18v92M74 18v92M100 64H195M195 17h90v94h-90zM285 64H380M380 110H460"
-                />
-                <path
-                  stroke-width="12"
-                  d="M389 100V74M410 100V45M431 100V60M452 100V18"
-                />
-                <circle cx="240" cy="64" r="28" />
-                <circle cx="240" cy="64" r="13" fill="currentColor" />
-              </svg>
-              <div class="flow">
-                <span>CSV</span><span>Local training</span><span>Scores</span>
+              <p>
+                PHARAOH-Guard scores each reading, applies explicit escalation
+                rules and records the response. A language model can explain a
+                decision. The rules determine which actions are available.
+              </p>
+              <p class="tools">FastAPI · LangGraph · FAISS · SQLite</p>
+              <div class="refs">
+                <a href="https://github.com/Ahmed0Elsawy/Pharaoh-gurad"
+                  >View repository ↗</a
+                ><a href="#evaluation">Test results ↓</a>
               </div>
             </div>
-            <div class="copy">
+            <figure class="screen">
+              <a href="assets/console.png"
+                ><img
+                  width="1160"
+                  height="673"
+                  src="assets/console.png"
+                  loading="lazy"
+                  alt="PHARAOH-Guard score form with Holiday peak at Giza selected"
+              /></a>
+              <figcaption>
+                Scoring console · Giza holiday preset
+                <a
+                  href="assets/console.png"
+                  aria-label="Enlarge scoring console"
+                  >Enlarge ↗</a
+                >
+              </figcaption>
+            </figure>
+          </div>
+          <div class="blueprint">
+            <div class="spread">
+              <h4>Inside PHARAOH-Guard</h4>
+              <div
+                class="choices"
+                role="group"
+                aria-label="Architecture view"
+                hidden
+              >
+                <button aria-pressed="true">Triage</button
+                ><button aria-pressed="false">Agents</button
+                ><button aria-pressed="false">Retrieval</button
+                ><button aria-pressed="false">Deployment</button>
+              </div>
+            </div>
+            <div class="view">
+              <p>
+                A FastAPI request takes one of two paths after scoring. Routine
+                cases close without an LLM call.
+              </p>
+              <div class="route">
+                <div class="node">
+                  <small>FastAPI</small><b>POST /readings</b>
+                </div>
+                <div class="node">
+                  <small>39 inputs</small><b>Risk classifier</b>
+                </div>
+                <div class="node accent">
+                  <small>Policy</small><b>Triage rules</b>
+                </div>
+                <div class="fork">
+                  <div class="node">
+                    <small>Routine</small><b>Close case</b>
+                  </div>
+                  <div class="node">
+                    <small>Escalated</small><b>Run playbook</b>
+                  </div>
+                </div>
+                <div class="node">
+                  <small>SQLite</small><b>Case &amp; audit log</b>
+                </div>
+              </div>
+              <a
+                class="citation"
+                href="https://github.com/Ahmed0Elsawy/Pharaoh-gurad/blob/main/pharaoh_guard/services/case_service.py"
+                >Inspect the case service ↗</a
+              >
+            </div>
+            <div class="view">
+              <p>
+                In multi-agent mode each worker returns control to the
+                supervisor, which chooses the next worker or ends the run.
+              </p>
+              <div class="route team">
+                <div class="node"><small>FastAPI</small><b>POST /ask</b></div>
+                <div class="node accent">
+                  <small>LangGraph</small><b>Supervisor</b>
+                </div>
+                <div class="fork">
+                  <div class="node"><b>Analyst</b></div>
+                  <div class="node"><b>Historian</b></div>
+                  <div class="node"><b>Writer</b></div>
+                </div>
+              </div>
+              <a
+                class="citation"
+                href="https://github.com/Ahmed0Elsawy/Pharaoh-gurad/blob/main/pharaoh_guard/multi_agent/graph.py"
+                >Inspect the routing graph ↗</a
+              >
+            </div>
+            <div class="view">
+              <p>
+                In retrieval mode the question goes straight to the situation
+                archive. Numbering the passages lets the model cite them in its
+                answer.
+              </p>
+              <div class="route">
+                <div class="node"><small>Input</small><b>Question</b></div>
+                <div class="node">
+                  <small>FAISS</small><b>Similar situations</b>
+                </div>
+                <div class="node">
+                  <small>Context</small><b>Numbered excerpts</b>
+                </div>
+                <div class="node accent">
+                  <small>LLM</small><b>Prompt + query</b>
+                </div>
+                <div class="node"><small>Output</small><b>Cited answer</b></div>
+              </div>
+              <a
+                class="citation"
+                href="https://github.com/Ahmed0Elsawy/Pharaoh-gurad/blob/main/pharaoh_guard/rag/chain.py"
+                >Inspect the retrieval chain ↗</a
+              >
+            </div>
+            <div class="view">
+              <p>
+                The Render blueprint starts a seeded demo with retrieval
+                disabled to reduce memory use. The full retrieval path needs a
+                local index and embedding dependencies.
+              </p>
+              <div class="route deployment">
+                <div class="node"><small>Render</small><b>Python 3.10</b></div>
+                <div class="node">
+                  <small>Startup</small><b>Seed demo cases</b>
+                </div>
+                <div class="node accent">
+                  <small>Uvicorn</small><b>FastAPI</b>
+                </div>
+                <div class="fork">
+                  <div class="node"><small>GET /</small><b>Console</b></div>
+                  <div class="node">
+                    <small>POST /readings</small><b>Case service</b>
+                  </div>
+                </div>
+              </div>
+              <a
+                class="citation"
+                href="https://github.com/Ahmed0Elsawy/Pharaoh-gurad/blob/main/render.yaml"
+                >Inspect the deployment blueprint ↗</a
+              >
+            </div>
+          </div>
+          <div class="evaluation" id="evaluation">
+            <div>
+              <div class="label">Model selection</div>
+              <h4>Why logistic regression?</h4>
+              <p>
+                On validation data, logistic regression caught every Critical
+                case. The random forest caught fewer than half. Logistic
+                regression also led on macro F1, so it advanced to the
+                time-based test.
+              </p>
+            </div>
+            <figure>
+              <figcaption>Critical recall · validation split</figcaption>
+              <div class="meter">
+                <div class="spread">Logistic regression <b>100%</b></div>
+                <meter min="0" max="100" value="100">100%</meter>
+              </div>
+              <div class="meter">
+                <div class="spread">Random forest <b>43.48%</b></div>
+                <meter min="0" max="100" value="43.48">43.48%</meter>
+              </div>
+            </figure>
+          </div>
+          <div class="scores">
+            <div><strong>13,984</strong> Test readings</div>
+            <div><strong>0.9267</strong> Macro F1</div>
+            <div><strong>98.15%</strong> Critical recall</div>
+            <div><strong>77.94%</strong> Critical precision</div>
+          </div>
+          <div class="note">
+            <p>
+              On the held-out test set, 15 of 68 Critical alerts were false
+              alarms. The test readings were simulated. These results do not
+              establish performance at live sites.
+            </p>
+            <a
+              href="https://github.com/Ahmed0Elsawy/Pharaoh-gurad/blob/main/data/model_metrics.json"
+              >Model report ↗</a
+            >
+          </div>
+          <div
+            class="experiment"
+            data-counts="[[54, 47], [54, 41], [54, 36], [54, 35], [54, 31], [54, 26], [54, 25], [54, 21], [53, 18], [53, 15], [53, 15], [53, 12], [52, 10], [52, 10]]"
+          >
+            <div>
+              <h4>When should an alert fire?</h4>
+              <p>
+                Raise the probability threshold to filter out false alarms. See
+                how many Critical cases the filter also misses in the
+                simulation.
+              </p>
+              <div id="outcome" aria-live="polite">
+                <b id="false">15</b> false alarms <b id="miss">1</b> missed
+              </div>
+              <a
+                class="citation"
+                href="https://github.com/Ahmed0Elsawy/Pharaoh-gurad/blob/main/data/test_predictions.csv"
+                >Test predictions ↗</a
+              >
+            </div>
+            <div>
+              <div class="spread key">
+                <strong id="recall">Recall 98.15%</strong
+                ><strong id="precision">Precision 77.94%</strong>
+              </div>
+              <div class="plot">
+                <div>
+                  <small>100%</small><small>75%</small><small>50%</small>
+                </div>
+                <svg viewBox="0 0 488 168" aria-hidden="true">
+                  <path
+                    d="M10 12H478M10 84H478M10 156H478"
+                    stroke="#45525b"
+                    stroke-dasharray="4 4"
+                  />
+                  <g fill="none" stroke-width="3" stroke-linejoin="round">
+                    <polyline
+                      stroke="var(--accent)"
+                      points="10,12.0 46,12.0 82,12.0 118,12.0 154,12.0 190,12.0 226,12.0 262,12.0 298,17.33 334,17.33 370,17.33 406,17.33 442,22.67 478,22.67"
+                    />
+                    <polyline
+                      stroke="var(--warm)"
+                      points="10,146.02 46,136.29 82,127.2 118,125.26 154,117.04 190,105.6 226,103.14 262,92.64 298,85.01 334,75.53 370,75.53 406,65.17 442,58.45 478,58.45"
+                    />
+                  </g>
+                  <path
+                    id="cursor"
+                    d="M0 0V168"
+                    transform="translate(334)"
+                    stroke="white"
+                    stroke-width="1.5"
+                  />
+                  <circle
+                    id="rc"
+                    cx="334"
+                    cy="17.33"
+                    r="6"
+                    fill="var(--accent)"
+                  />
+                  <circle
+                    id="pc"
+                    cx="334"
+                    cy="75.53"
+                    r="6"
+                    fill="var(--warm)"
+                  />
+                </svg>
+                <label hidden for="threshold"
+                  >Critical threshold
+                  <output for="threshold">0.50</output></label
+                ><input
+                  hidden
+                  type="range"
+                  id="threshold"
+                  min="5"
+                  max="70"
+                  step="5"
+                  value="50"
+                />
+              </div>
+            </div>
+          </div>
+        </article>
+        <article id="smartml">
+          <div class="caseTop">
+            <div>
+              <div class="label">02 &nbsp; / &nbsp; Browser-based AutoML</div>
               <h3>SmartML</h3>
               <p>
-                Compare models on a small tabular dataset without sending the
-                CSV to a server. The browser handles profiling, training and
-                evaluation.
+                Can someone compare models on a small spreadsheet without
+                uploading the data to a server?
+              </p>
+              <p>
+                SmartML parses the CSV, infers the task and trains models inside
+                the browser. Local execution keeps data on the device and limits
+                the practical size of a training run.
               </p>
               <p class="tools">TypeScript · React · Vite</p>
-              <div class="result">
-                <b>Local</b> Model training <span>CSV stays in browser</span>
+              <div class="refs">
+                <a href="https://github.com/Ahmed0Elsawy/SmartML"
+                  >View repository ↗</a
+                ><a href="#pipeline">Training pipeline ↓</a>
               </div>
-              <details>
-                <summary>Training &amp; model selection</summary>
-                <p>
-                  SmartML infers classification or regression from the target
-                  column. It trains models on a split dataset and compares
-                  held-out scores. Permutation importance shows which inputs
-                  influence the winning model. An uncertainty queue helps users
-                  choose examples to label next.
-                </p>
-                <p>University graduation project · Grade A+</p>
-              </details>
-              <a href="https://github.com/Ahmed0Elsawy/SmartML"
-                >SmartML source ↗</a
-              >
             </div>
-          </article>
-        </div>
+            <div class="gallery">
+              <div
+                class="choices"
+                role="group"
+                aria-label="SmartML application screenshot"
+                hidden
+              >
+                <button aria-pressed="true">Data overview</button
+                ><button aria-pressed="false">Results</button>
+              </div>
+              <figure class="view screen">
+                <a href="assets/overview.png"
+                  ><img
+                    src="assets/overview.png"
+                    width="1360"
+                    height="865"
+                    loading="lazy"
+                    alt="SmartML overview of the Iris CSV showing 150 rows and three balanced classes"
+                /></a>
+                <figcaption>
+                  Iris · Uploaded CSV
+                  <a
+                    href="assets/overview.png"
+                    aria-label="Enlarge Iris data overview"
+                    >Enlarge ↗</a
+                  >
+                </figcaption>
+              </figure>
+              <figure class="view screen">
+                <a href="assets/results.png"
+                  ><img
+                    src="assets/results.png"
+                    width="1360"
+                    height="865"
+                    loading="lazy"
+                    alt="SmartML local Iris run comparing five classifiers on held-out data"
+                /></a>
+                <figcaption>
+                  Single Iris run · 30 test rows
+                  <a href="assets/results.png" aria-label="Enlarge Iris results"
+                    >Enlarge ↗</a
+                  >
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+          <div id="pipeline" class="blueprint">
+            <h4>From CSV to model comparison</h4>
+            <p>
+              For classification, the engine fits five models on the same split.
+              It ranks them by test accuracy and measures the effect of
+              shuffling each input to the winning model.
+            </p>
+            <div class="route pipeline">
+              <div class="node">
+                <small>CSV</small><b>Parse &amp; profile</b>
+              </div>
+              <div class="node"><small>Seed 42</small><b>80 / 20 split</b></div>
+              <div class="node accent">
+                <small>Train</small><b>Five classifiers</b>
+              </div>
+              <div class="node">
+                <small>Score</small><b>Rank by accuracy</b>
+              </div>
+              <div class="fork">
+                <div class="node">
+                  <small>Best model</small><b>Feature importance</b>
+                </div>
+                <div class="node">
+                  <small>Top three</small><b>Soft voting</b>
+                </div>
+              </div>
+            </div>
+            <a
+              class="citation"
+              href="https://github.com/Ahmed0Elsawy/SmartML/blob/main/src/lib/ml/engine.ts"
+              >Inspect the TypeScript engine ↗</a
+            >
+          </div>
+          <div class="note">
+            <p>
+              <strong>Reading the results.</strong> Four classifiers tied on the
+              30-row Iris test split. Because SmartML uses that split to rank
+              the models, the score helps compare candidates. A separate
+              evaluation set would be needed to estimate performance on new
+              data.
+            </p>
+            <a
+              href="https://github.com/mwaskom/seaborn-data/blob/master/iris.csv"
+              >Iris dataset ↗</a
+            >
+          </div>
+        </article>
+        <h3 class="more" id="more">More projects</h3>
         <div class="row">
           <h3>University Timetable Generator</h3>
           <p>
@@ -262,7 +584,7 @@
         </div>
       </section>
       <section class="split" id="about">
-        <h2>About me<span>.</span></h2>
+        <h2>Expertise</h2>
         <div>
           <p class="lead">
             I’m an AI Engineer based in Cairo. I care about what happens between
@@ -273,7 +595,7 @@
             designing APIs that keep decisions traceable. I’m interested in
             roles spanning applied machine learning and generative AI.
           </p>
-          <h3>Technical expertise</h3>
+          <h3>Technical focus</h3>
           <dl>
             <dt>Generative AI &amp; NLP</dt>
             <dd>
@@ -294,9 +616,9 @@
         </div>
       </section>
       <section class="split" id="experience">
-        <h2>Background<span>.</span></h2>
+        <h2>Background</h2>
         <div>
-          <div class="micro">Nov 2025 – Jun 2026</div>
+          <div class="label">Nov 2025 – Jun 2026</div>
           <h3>Generative &amp; Agentic AI Trainee</h3>
           <p>Digital Egypt Pioneers Initiative (DEPI)</p>
           <p>
@@ -321,8 +643,8 @@
       </section>
       <section class="split" id="contact">
         <div>
-          <h2>Contact<span>.</span></h2>
-          <p>Based in Cairo, Egypt</p>
+          <h2>Contact</h2>
+          <p>Open to AI engineering roles · Cairo, Egypt</p>
           <a href="https://www.linkedin.com/in/ahmed-ayman-elsawy/"
             >LinkedIn ↗</a
           >
